@@ -1,60 +1,26 @@
 {
- 
   "scripts": {
- 
-   
-  "build": "tsc",
- 
-   
-  "start": "node dist/main.js",
- 
-   
-  "dev": "ts-node src/main.ts"
- 
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts"
   },
- 
   "devDependencies": {
- 
-   
-  "@types/marked-terminal": "^6.1.1",
- 
-   
-  "@types/node": "^25.6.0",
- 
-   
-  "ts-node": "^10.9.2",
- 
-   
-  "typescript": "^6.0.3"
- 
+    "@types/marked-terminal": "^6.1.1",
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
   },
- 
   "name": "stage_1",
- 
   "version": "1.0.0",
- 
   "description": "",
- 
   "main": "main.js",
- 
   "type": "module",
- 
   "keywords": [],
- 
   "author": "",
- 
   "license": "ISC",
- 
   "dependencies": {
- 
-   
-  "dotenv": "^17.4.2",
- 
-   
-  "marked": "^15.0.12",
- 
-   
-  "marked-terminal": "^7.3.0"
- 
+    "dotenv": "^17.4.2",
+    "marked": "^15.0.12",
+    "marked-terminal": "^7.3.0"
   }
 }
